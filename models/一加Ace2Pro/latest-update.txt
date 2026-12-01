@@ -1,10 +1,10 @@
-本地更新时间: 2026-08-27 05:47:45
+本地更新时间: 2026-12-01 00:39:24
 查询地区: CN
-最新 OTA 版本: PJA110_11.H.14_3140_202608191240
-版本名称: PJA110_16.0.5.1201(CN01)
+最新 OTA 版本: PJA110_11.H.15_3150_202611201550
+版本名称: PJA110_16.0.5.1301(CN01)
 Android 版本: Android 16
-ColorOS 版本: PJA110_16.0.5.1201(CN01)
-安全补丁: 2026-08-01
-发布时间: 2026/08/27 02:17:04
-ROM 下载链接: https://component-ota-cn.allawntech.com/downloadCheck?c=304fdcd915c8e030d16b695562e6eb2a&p=a6c78fdd375d888b30ced9f9449e37669678f4b34f3254f38dbe00b091795597edeb6addb5713674b532d3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=dc8f61d6410bef09488058f27d8684ec&id=6a8594ec92ce7c01836a3eec&taste=1&supportDLTaste=0&mode=1&tr=manual&s=96452550c8f65abf930d4506a2fcd2cb
-更新日志链接: https://gauss-compotacostauto-cn.allawnfs.com/remove-304fdcd915c8e030d16b695562e6eb2a/component-ota/26/08/27/efe213bba178450bbb65a5c3b226a56f.html
+ColorOS 版本: PJA110_16.0.5.1301(CN01)
+安全补丁: 2026-11-01
+发布时间: 2026/11/30 07:59:33
+ROM 下载链接: https://component-ota-cn.allawntech.com/downloadCheck?c=990967854bafa0ca9aa1714e34692ee1&p=a6c78fdd365488883ace8ea742c96566c325fdb4423454f48cb903e9c72f59c0bfba628aef2e3573b56dd3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=eef4b6577a43cad574ea69a8c4096d12&id=6b039f487d8131017f15b01b&taste=1&supportDLTaste=0&mode=1&tr=manual&s=31489273472a5d845cb31ccc368b81bf
+更新日志链接: https://gauss-compotacostauto-cn.allawnfs.com/remove-990967854bafa0ca9aa1714e34692ee1/component-ota/26/11/30/8e4d6df25fb44a6298dd2dfac157cd8f.html
