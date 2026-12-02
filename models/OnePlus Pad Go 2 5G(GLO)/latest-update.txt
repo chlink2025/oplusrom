@@ -1,10 +1,10 @@
-本地更新时间: 2026-10-27 02:54:37
+本地更新时间: 2026-12-02 09:45:20
 查询地区: GL
-最新 OTA 版本: OPD2505_11.A.36_0360_202610091649
-版本名称: OPD2505_16.0.5.1301(EX01)
+最新 OTA 版本: OPD2505_11.A.37_0370_202611111253
+版本名称: OPD2505_16.0.5.1302(EX01)
 Android 版本: Android 16
-ColorOS 版本: OPD2505_16.0.5.1301(EX01)
-安全补丁: 2026-10-01
-发布时间: 2026/10/27 00:00:43
-ROM 下载链接: https://component-ota-sg.allawnos.com/downloadCheck?c=f342281c696d0515a100c85ee21fbae4&p=f088224e016b1389a4bc9b0c4435de641575139c2a36c0ea79189d869897d13612eb351dab027cb1465a452b5ef4&d=b7ce601143611397f3f2d646007a853e1a3c4ed07f2b97f43c4dd1d191cbd2714cbd320fe30771e9&g=2f8c956e085dae9064398318f56c30de&id=6ac9aa4b92ce7c01836a8120&taste=0&supportDLTaste=0&mode=1&tr=manual&s=b8b3c7352b93b1ff3577a00d41c71981
-更新日志链接: https://gauss-componentotamanual.allawnofs.com/remove-f342281c696d0515a100c85ee21fbae4/component-ota/26/10/26/f3bfc48e6443419a97834a6c074bc47c.html
+ColorOS 版本: OPD2505_16.0.5.1302(EX01)
+安全补丁: 2026-11-01
+发布时间: 2026/12/02 00:18:16
+ROM 下载链接: https://component-ota-sg.allawnos.com/downloadCheck?c=1519efb5e2a63d059d5ca74ccc5d5f86&p=f088224e016a1389adbc920d15618260112d10922d3ec0e0764cc682ca9283331ab0351fab017ab1400d452b5ef4&d=b7ce601143611397f3f2d646007a853e1a3c4ed07f2b97f43c4dd1d191cbd2714cbd320fe30771e9&g=744a2d73ec42fd8f49d5e69a188a8325&id=6afe7b5f7d8131017f15abe4&taste=0&supportDLTaste=0&mode=1&tr=manual&s=12195a4f5ff43023fc10429564d7efdc
+更新日志链接: https://gauss-componentotamanual.allawnofs.com/remove-1519efb5e2a63d059d5ca74ccc5d5f86/component-ota/26/12/01/f9db7eb55239475f98fbc1832da11e2c.html
