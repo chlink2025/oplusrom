@@ -1,10 +1,10 @@
-本地更新时间: 2026-11-18 19:45:30
+本地更新时间: 2026-12-03 14:08:41
 查询地区: CN
-最新 OTA 版本: PLY110_11.C.11_1110_202611041133
-版本名称: PLY110_17.0.0.101(CN01)
+最新 OTA 版本: PLY110_11.C.12_1120_202611272234
+版本名称: PLY110_17.0.0.102(CN01)
 Android 版本: Android 17
-ColorOS 版本: PLY110_17.0.0.101(CN01)
+ColorOS 版本: PLY110_17.0.0.102(CN01)
 安全补丁: 2026-11-01
-发布时间: 2026/11/18 07:15:15
-ROM 下载链接: https://component-ota-cn.allawntech.com/downloadCheck?c=11057c9466c98f9152bd9d211ebba89b&p=a6c78fdd3654888a3dce89fa44cc34619772fbe6186054ff8cba5bb0907c5595bfec62d9b12c6522ee3cd3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=8735d75e7ee5397849af6d948d22664b&id=6aeae7a1350d39017fff32f2&taste=1&supportDLTaste=0&mode=1&tr=manual&s=73fc8d84336c40ec06939cad682c67ba
-更新日志链接: https://gauss-compotacostauto-cn.allawnfs.com/remove-11057c9466c98f9152bd9d211ebba89b/component-ota/26/11/18/ec43dffa274f4fb3885998405c479dff.html
+发布时间: 2026/12/03 06:30:41
+ROM 下载链接: https://component-ota-cn.allawntech.com/downloadCheck?c=0ae2921192b96b8a84d1600f8a045402&p=a6c78fdd3654888831ce88a74b9c3060c178ffb41f3754a5d7ba5abf9e7d52c1eeb834d3b470622fb96fd3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=b841ed619108a9e0d60a68beb745ee16&id=6b0a6eee350d39017fff5adb&taste=1&supportDLTaste=0&mode=1&tr=manual&s=d5da97f27a853c563333d14196330afa
+更新日志链接: https://gauss-compotacostauto-cn.allawnfs.com/remove-0ae2921192b96b8a84d1600f8a045402/component-ota/26/12/03/3be1cc936c3540cfb3d0b8198e305ce9.html
