@@ -1,10 +1,10 @@
-本地更新时间: 2026-09-03 02:05:10
+本地更新时间: 2026-12-04 12:04:52
 查询地区: CN
-最新 OTA 版本: OPD2404_11.F.30_2300_202608140040
-版本名称: OPD2404_16.0.5.1201(CN01)
-Android 版本: Android 16
-ColorOS 版本: OPD2404_16.0.5.1201(CN01)
-安全补丁: 2026-08-01
-发布时间: 2026/09/03 01:21:08
-ROM 下载链接: https://component-ota-cn.allawntech.com/downloadCheck?c=316f00c3663fbe6844161ccc87026275&p=a6c78fdd375d888b3ece8ba716ca32329224afe5193554a2d4bd5bb9c5200590bcb967d2b5783620b938d3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=b3ffe6054b295cc738d289fbd9c72d73&id=6a82aec892ce7c01806f6d81&taste=1&supportDLTaste=0&mode=1&tr=manual&s=8da866b88d83434c178f21b4baf541e5
-更新日志链接: https://gauss-compotacostauto-cn.allawnfs.com/remove-316f00c3663fbe6844161ccc87026275/component-ota/26/09/02/fe94daaf54b0404bba7364d420991b9c.html
+最新 OTA 版本: OPD2404_11.H.10_3100_202611231838
+版本名称: OPD2404_17.0.0.101(CN01)
+Android 版本: Android 17
+ColorOS 版本: OPD2404_17.0.0.101(CN01)
+安全补丁: 2026-11-01
+发布时间: 2026/12/04 04:05:02
+ROM 下载链接: https://component-ota-cn.allawntech.com/downloadCheck?c=f2b0781bff48e4782f18f530bbc87dc4&p=a6c78fdd365488883aceddaa469967629670fab2196754ffd7bc03b8942d5596ebbb33d3e12a622ebe6dd3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=bb2282f9b7058d8f8d33465a0d31d9f1&id=6b04528d350d39017fff52a1&taste=1&supportDLTaste=0&mode=1&tr=manual&s=05f5dbec5f234d4210beb444f5bccecb
+更新日志链接: https://gauss-compotacostauto-cn.allawnfs.com/remove-f2b0781bff48e4782f18f530bbc87dc4/component-ota/26/12/04/fe27cff5981e4f86b0c83e47797ad8bc.html
