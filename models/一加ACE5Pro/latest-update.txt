@@ -1,10 +1,10 @@
-本地更新时间: 2026-11-03 18:49:52
+本地更新时间: 2026-12-07 05:13:59
 查询地区: CN
-最新 OTA 版本: PKR110_11.F.11_2110_202610310143
-版本名称: PKR110_17.0.0.101(CN01)
+最新 OTA 版本: PKR110_11.F.12_2120_202611301944
+版本名称: PKR110_17.0.0.102(CN01)
 Android 版本: Android 17
-ColorOS 版本: PKR110_17.0.0.101(CN01)
-安全补丁: 2026-09-01
-发布时间: 2026/11/03 12:47:20
-ROM 下载链接: https://component-ota-cn.allawntech.com/downloadCheck?c=ad8269d381568b33cf783d2af9399440&p=a6c78fdd3654888a38ceddae139c67619774f9b4436e54a58ce85bec902e5092ebbd34d2b62d3173b43cd3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=7415d8b24e4d5a8161912b4b677b3028&id=6ae7dc53350d39017fff2c80&taste=1&supportDLTaste=0&mode=1&tr=manual&s=6c8b239038519abf190ff9c7f37e4918
-更新日志链接: https://gauss-compotacostauto-cn.allawnfs.com/remove-ad8269d381568b33cf783d2af9399440/component-ota/26/11/03/6bf048144f3e4b4e8e96c52469a720f2.html
+ColorOS 版本: PKR110_17.0.0.102(CN01)
+安全补丁: 2026-11-01
+发布时间: 2026/12/07 04:02:37
+ROM 下载链接: https://component-ota-cn.allawntech.com/downloadCheck?c=a3278148da373318f61bab4b13a8a03e&p=a6c78fdd3654888939ce8ffa10c93135c423fee0493254f680ea00ec952a07c0bbba6ad3e129622eb938d3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=49612d2dc4666c557e8efb7ff8f33442&id=6b0d83847d8131017f15bbbd&taste=1&supportDLTaste=0&mode=1&tr=manual&s=372e4cfc7ae6e44618ee7b66dfe21d4e
+更新日志链接: https://gauss-compotacostauto-cn.allawnfs.com/remove-a3278148da373318f61bab4b13a8a03e/component-ota/26/12/07/7d366efd345544bdb50f8a37cb054ea3.html
