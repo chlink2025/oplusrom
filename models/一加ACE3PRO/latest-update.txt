@@ -1,10 +1,10 @@
-本地更新时间: 2026-10-28 03:03:54
+本地更新时间: 2026-12-08 22:48:38
 查询地区: CN
-最新 OTA 版本: PJX110_11.F.18_2180_202610152246
-版本名称: PJX110_16.0.5.1301(CN01)
-Android 版本: Android 16
-ColorOS 版本: PJX110_16.0.5.1301(CN01)
-安全补丁: 2026-10-01
-发布时间: 2026/10/28 01:15:24
-ROM 下载链接: https://component-ota-cn.allawntech.com/downloadCheck?c=0cfe9ee3a1acf24f5df4f6f5b647e514&p=a6c78fdd3655888b30ce8baa439836329576abb34c3754a6d1b600ee9f2d07c6e2be6bdcb57b6223ba3ad3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=2f9ca2f5e0aafc9205db1fdc3ec9ab40&id=6ae0866b350d39017fff25e9&taste=1&supportDLTaste=0&mode=1&tr=manual&s=26ad0f650e8396e4d62663f72f933674
-更新日志链接: https://gauss-compotacostauto-cn.allawnfs.com/remove-0cfe9ee3a1acf24f5df4f6f5b647e514/component-ota/26/10/27/fc81d354064f4447886810e2f9aaba4f.html
+最新 OTA 版本: PJX110_11.H.11_3110_202611252004
+版本名称: PJX110_17.0.1.200(CN01)
+Android 版本: Android 17
+ColorOS 版本: PJX110_17.0.1.200(CN01)
+安全补丁: 2026-11-01
+发布时间: 2026/12/08 12:40:04
+ROM 下载链接: https://component-ota-cn.allawntech.com/downloadCheck?c=6cdaaad0c6e09636127512bda71ea74c&p=a6c78fdd365488883ccedfae4ace35379371f8e41e6354f186b75aeb952e0296eebd6bdcb2713021b969d3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=5a4f09e34cf71e59963770f91afa5817&id=6b17b57d7d8131017f15caba&taste=1&supportDLTaste=0&mode=1&tr=manual&s=4fe5273fc6dc214afcb20fe0bb92a264
+更新日志链接: https://gauss-compotacostauto-cn.allawnfs.com/remove-6cdaaad0c6e09636127512bda71ea74c/component-ota/26/12/08/323969005a834507a38dc471a35f0ee5.html
