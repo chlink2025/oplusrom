@@ -1,10 +1,10 @@
-本地更新时间: 2026-11-12 19:19:22
+本地更新时间: 2026-12-13 03:34:03
 查询地区: CN
-最新 OTA 版本: RMX5200_11.C.31_1310_202611041548
-版本名称: RMX5200_17.0.1.201(CN01)
+最新 OTA 版本: RMX5200_11.C.33_1330_202612031324
+版本名称: RMX5200_17.0.2.300(CN01)
 Android 版本: Android 17
-ColorOS 版本: RMX5200_17.0.1.201(CN01)
-安全补丁: 2026-11-01
-发布时间: 2026/11/12 13:49:34
-ROM 下载链接: https://component-ota-cn.allawntech.com/downloadCheck?c=a05c5949c200e05fd3ea3fec24ab4bb4&p=a6c78fdd3654888a3dce88ad14966561c426abe41f6e54f584b65bbf912859c7efea67dcb57b6324b83dd3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=2d5c8ec2b8389570ba9a878de8b039da&id=6af43dbc7d8131017f159cb7&taste=1&supportDLTaste=0&mode=1&tr=manual&s=b2b435e9bad92eb47ba6f80b9c559609
-更新日志链接: https://gauss-compotacostauto-cn.allawnfs.com/remove-a05c5949c200e05fd3ea3fec24ab4bb4/component-ota/26/11/12/5fc41a0859d0456ca61ccb86daa4cc38.html
+ColorOS 版本: RMX5200_17.0.2.300(CN01)
+安全补丁: 2026-12-01
+发布时间: 2026/12/12 07:00:02
+ROM 下载链接: https://component-ota-cn.allawntech.com/downloadCheck?c=d658f22da47999a04270b24dbe3aeaa1&p=a6c78fdd3657888a3aced5af479a67329173f5e94b3454f386bb5bee9e2954c1b9bb6689ef7e3673e868d3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=6aa78e4a7f1faa960efb60fe70df5f75&id=6b1cbb9f7d8131017f15d01d&taste=1&supportDLTaste=0&mode=1&tr=manual&s=1bb3644ebe8ceb881bcb9b6e8b2a3596
+更新日志链接: https://gauss-compotacostauto-cn.allawnfs.com/remove-d658f22da47999a04270b24dbe3aeaa1/component-ota/26/12/12/e1948103b90a4f7596eab71e2d57b6e7.html
