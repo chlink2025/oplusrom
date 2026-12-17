@@ -1,10 +1,10 @@
-本地更新时间: 2026-12-04 12:03:03
+本地更新时间: 2026-12-17 17:27:22
 查询地区: GL
-最新 OTA 版本: CPH2645_11.H.31_3310_202610211519
-版本名称: CPH2645_17.0.0.105(EX01)
+最新 OTA 版本: CPH2645_11.H.35_3350_202612080030
+版本名称: CPH2645_17.0.1.200(EX01)
 Android 版本: Android 17
-ColorOS 版本: CPH2645_17.0.0.105(EX01)
-安全补丁: 2026-10-01
-发布时间: 2026/12/04 09:38:55
-ROM 下载链接: https://component-ota-sg.allawnos.com/downloadCheck?c=78dbf0a461e6e731da3b2ebfff618fa4&p=f088224e016b138aa6bc9a024165df33457c18967c64c0e076129e8498c3d53047b3631efc5526e7410d452b5ef4&d=b7ce601143611397f3f2d646007a853e1a3c4ed07f2b97f43c4dd1d191cbd2714cbd320fe30771e9&g=b916862e82ee2122be9c570239ab1345&id=6b1287797d8131017f15c49d&taste=0&supportDLTaste=0&mode=1&tr=manual&s=35da850511f82806e49885f1dfe62625
-更新日志链接: https://gauss-componentotamanual.allawnofs.com/remove-78dbf0a461e6e731da3b2ebfff618fa4/component-ota/26/12/04/c7bfd3f778e24a1298c745bbf33bffb0.html
+ColorOS 版本: CPH2645_17.0.1.200(EX01)
+安全补丁: 2026-12-01
+发布时间: 2026/12/17 09:07:43
+ROM 下载链接: https://component-ota-sg.allawnos.com/downloadCheck?c=80a66ee7d33c1428dde56982dffdea71&p=f088224e01691388acbcc0564a318764127a13c12f30c0ba771ec7d5cf94816547e2654ca9072fe6140e452b5ef4&d=b7ce601143611397f3f2d646007a853e1a3c4ed07f2b97f43c4dd1d191cbd2714cbd320fe30771e9&g=98d8c0bfc3e457c95be772f23c7f367b&id=6b178200350d39017fff6b29&taste=1&supportDLTaste=0&mode=1&tr=manual&s=a1be4effa6f555efaa60f944055abe5a
+更新日志链接: https://gauss-componentotamanual.allawnofs.com/remove-80a66ee7d33c1428dde56982dffdea71/component-ota/26/12/17/c43ae0a0556f4d03b63fc77d64e0f91c.html
