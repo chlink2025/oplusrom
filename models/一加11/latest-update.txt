@@ -1,10 +1,10 @@
-本地更新时间: 2026-10-21 16:19:13
+本地更新时间: 2026-12-17 03:55:40
 查询地区: CN
-最新 OTA 版本: PHB110_11.H.14_3140_202610122342
-版本名称: PHB110_16.0.5.1301(CN01)
-Android 版本: Android 16
-ColorOS 版本: PHB110_16.0.5.1301(CN01)
-安全补丁: 2026-10-01
-发布时间: 2026/10/21 10:40:15
-ROM 下载链接: https://component-ota-cn.allawntech.com/downloadCheck?c=934f19f07d6c77aff31aee3d9e9c33d7&p=a6c78fdd3655888b3dce8ca7409b32639723f8b54d6354f5d7b75abe93295197edea30dbe12d3724ef6dd3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=c94a0b26527f1e31a562d22c4e354def&id=6acee9427d8131017f156ba8&taste=1&supportDLTaste=0&mode=1&tr=manual&s=cba1e36fbc47b357809d1db26ab3d672
-更新日志链接: https://gauss-compotacostauto-cn.allawnfs.com/remove-934f19f07d6c77aff31aee3d9e9c33d7/component-ota/26/10/21/4f943cf379c648fb8a435e6b1405b4e5.html
+最新 OTA 版本: PHB110_11.J.11_4110_202612032032
+版本名称: PHB110_17.0.1.200(CN01)
+Android 版本: Android 17
+ColorOS 版本: PHB110_17.0.1.200(CN01)
+安全补丁: 2026-11-01
+发布时间: 2026/12/17 03:16:42
+ROM 下载链接: https://component-ota-cn.allawntech.com/downloadCheck?c=4bea790e0aafc3cffd7e3ad28cc81142&p=a6c78fdd3657888a3dcedca9449c6566c271a9e44a3254f4d6ef5bba91285397bcee65ddef2d3221ec33d3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=ceca6e2d9430eed188e18c011e75aa45&id=6b1211b07d8131017f15c223&taste=1&supportDLTaste=0&mode=1&tr=manual&s=4ebbca2d70618838f61b5ddea491992b
+更新日志链接: https://gauss-compotacostauto-cn.allawnfs.com/remove-4bea790e0aafc3cffd7e3ad28cc81142/component-ota/26/12/17/02196df5779e45009e86aea0c974923d.html
