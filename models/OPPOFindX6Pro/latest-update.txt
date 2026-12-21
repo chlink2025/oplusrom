@@ -1,10 +1,10 @@
-本地更新时间: 2026-12-17 03:55:24
+本地更新时间: 2026-12-21 20:35:35
 查询地区: CN
-最新 OTA 版本: PGEM10_11.J.09_4090_202612032035
-版本名称: PGEM10_17.0.1.200(CN01)
+最新 OTA 版本: PGEM10_11.J.10_4100_202612182040
+版本名称: PGEM10_17.0.1.201(CN01)
 Android 版本: Android 17
-ColorOS 版本: PGEM10_17.0.1.200(CN01)
+ColorOS 版本: PGEM10_17.0.1.201(CN01)
 安全补丁: 2026-11-01
-发布时间: 2026/12/17 03:16:11
-ROM 下载链接: https://component-ota-cn.allawntech.com/downloadCheck?c=4de1f1438bef62e59c18fc36ce0dba04&p=a6c78fdd3657888a3ace8bfc13c93530c570fce9183054f3d0ba5bbb957d5793bcbf6bd9e37a3875b56fd3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=14b50394c1968d034242cd41fb1eeb7f&id=6b118fdc7d8131017f15c215&taste=1&supportDLTaste=0&mode=1&tr=manual&s=7ced01f2e6c6c1de166f60fd65c45ab0
-更新日志链接: https://gauss-compotacostauto-cn.allawnfs.com/remove-4de1f1438bef62e59c18fc36ce0dba04/component-ota/26/12/17/ec897a21eb064159b21fe4090db1cb64.html
+发布时间: 2026/12/21 08:00:06
+ROM 下载链接: https://component-ota-cn.allawntech.com/downloadCheck?c=d79c2d4d7d70705fd5691bb94a1bff1a&p=a6c78fdd3657888b31ceddf9139c63309276f9b2186754a3d3bd5bbe912b02c6e3be318fb1706227ec6dd3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=8e393730e4b3cf29bea51a190f9b42de&id=6b254c29350d39017fff79c8&taste=1&supportDLTaste=0&mode=1&tr=manual&s=2d1dd038e1d5907d2a49086eba286ecc
+更新日志链接: https://gauss-compotacostauto-cn.allawnfs.com/remove-d79c2d4d7d70705fd5691bb94a1bff1a/component-ota/26/12/21/6e47018969504779bcdca43714cc6799.html
