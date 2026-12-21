@@ -1,10 +1,10 @@
-本地更新时间: 2026-11-19 05:02:45
+本地更新时间: 2026-12-21 03:08:37
 查询地区: CN
-最新 OTA 版本: PLU110_11.C.13_1130_202611111814
-版本名称: PLU110_17.0.0.100(CN01)
+最新 OTA 版本: PLU110_11.C.19_1190_202612121630
+版本名称: PLU110_17.0.0.110(CN01)
 Android 版本: Android 17
-ColorOS 版本: PLU110_17.0.0.100(CN01)
-安全补丁: 2026-10-01
-发布时间: 2026/11/19 02:58:49
-ROM 下载链接: https://component-ota-cn.allawntech.com/downloadCheck?c=80202dc7c153b8151a0556742461b24d&p=a6c78fdd3654888b3bce8ca9469d35379270f9e34f3554f484b85aed912855c7e2ed678aee2a6373be3ad3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=fade2a47c4196f06b6df822f420a817f&id=6afe6039350d39017fff4c5b&taste=1&supportDLTaste=0&mode=1&tr=manual&s=2d173a9cae588408c3ac627c0732902c
-更新日志链接: https://gauss-compotacostauto-cn.allawnfs.com/remove-80202dc7c153b8151a0556742461b24d/component-ota/26/11/19/c23108ecc3f749b2be531cb3d5abc230.html
+ColorOS 版本: PLU110_17.0.0.110(CN01)
+安全补丁: 2026-12-01
+发布时间: 2026/12/21 03:06:51
+ROM 下载链接: https://component-ota-cn.allawntech.com/downloadCheck?c=1d706bc311cb9e4bce40ce302258eb9d&p=a6c78fdd3657888b3bcedca9169b6467c322f4e21c3354f0d4bd5beec02e0594bfea65dcb52c3375b56fd3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=826f7ff092773be736ba2285e64f03fb&id=6b1d2a8d7d8131017f15d03d&taste=1&supportDLTaste=0&mode=1&tr=manual&s=881a3800bc549990b4ee163c83d43831
+更新日志链接: https://gauss-compotacostauto-cn.allawnfs.com/remove-1d706bc311cb9e4bce40ce302258eb9d/component-ota/26/12/21/c81441ad1d3a422d8dfa10acd92d7245.html
