@@ -1,10 +1,10 @@
-本地更新时间: 2026-11-03 18:49:54
+本地更新时间: 2026-12-22 18:31:11
 查询地区: CN
-最新 OTA 版本: PLF110_11.F.37_2370_202610191708
-版本名称: PLF110_17.0.0.101(CN01)
+最新 OTA 版本: PLF110_11.F.39_2390_202612112056
+版本名称: PLF110_17.0.1.200(CN01)
 Android 版本: Android 17
-ColorOS 版本: PLF110_17.0.0.101(CN01)
-安全补丁: 2026-09-01
-发布时间: 2026/11/03 12:46:46
-ROM 下载链接: https://component-ota-cn.allawntech.com/downloadCheck?c=8c76e65769e61ae60c49bafe001a8463&p=a6c78fdd3655888b30ced5ab11993562c473aee31c3754f386bd5bbf912a55c3beb667dab42b6426bb6fd3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=12e9aae375e810adee27142e7b1d3a67&id=6ad615097d8131017f1575ce&taste=1&supportDLTaste=0&mode=1&tr=manual&s=d69cd76d032b590b69319330faac0a3a
-更新日志链接: https://gauss-compotacostauto-cn.allawnfs.com/remove-8c76e65769e61ae60c49bafe001a8463/component-ota/26/11/03/b53f289da34c41d8b12e79462b14d4b4.html
+ColorOS 版本: PLF110_17.0.1.200(CN01)
+安全补丁: 2026-12-01
+发布时间: 2026/12/22 06:18:34
+ROM 下载链接: https://component-ota-cn.allawntech.com/downloadCheck?c=49d84fc8afb5b693c5c2e767c85a718e&p=a6c78fdd3657888b3bceddad44c96364c522f8e6483554f48cbe5bbcc27b5394efe933dce529392eef6ad3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=25492305c478f618257888c73c2892ac&id=6b1cf9437d8131017f15d01f&taste=1&supportDLTaste=0&mode=1&tr=manual&s=3367997367f89d54c5a5f24667a82510
+更新日志链接: https://gauss-compotacostauto-cn.allawnfs.com/remove-49d84fc8afb5b693c5c2e767c85a718e/component-ota/26/12/22/aa0d94336df141a4b9a5df5219b1215e.html
