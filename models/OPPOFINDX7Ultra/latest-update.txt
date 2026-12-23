@@ -1,10 +1,10 @@
-本地更新时间: 2026-11-10 05:14:43
+本地更新时间: 2026-12-23 18:25:19
 查询地区: CN
-最新 OTA 版本: PHY110_11.H.10_3100_202610291237
-版本名称: PHY110_17.0.0.100(CN01)
+最新 OTA 版本: PHY110_11.H.11_3110_202612130033
+版本名称: PHY110_17.0.2.300(CN01)
 Android 版本: Android 17
-ColorOS 版本: PHY110_17.0.0.100(CN01)
-安全补丁: 2026-10-01
-发布时间: 2026/11/10 03:33:07
-ROM 下载链接: https://component-ota-cn.allawntech.com/downloadCheck?c=7d9fbe8866cf8f1d3a562216f744c96d&p=a6c78fdd3655888830cedfaf10cc6766c121aeb54c3554a484b600ec9f7a04c0e9ba368fe52b3676b838d3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=2bc36ae7af860627bb22d1fbda5b466b&id=6ae32e5c350d39017fff28df&taste=1&supportDLTaste=0&mode=1&tr=manual&s=53ec2f72e4764dfa876a0e01c83f0b37
-更新日志链接: https://gauss-compotacostauto-cn.allawnfs.com/remove-7d9fbe8866cf8f1d3a562216f744c96d/component-ota/26/11/10/ae13f33bb9364ec4ac21356f3f2a9746.html
+ColorOS 版本: PHY110_17.0.2.300(CN01)
+安全补丁: 2026-12-01
+发布时间: 2026/12/23 09:00:34
+ROM 下载链接: https://component-ota-cn.allawntech.com/downloadCheck?c=2e4867816a4746702c212bcab1c8bc1f&p=a6c78fdd3657888b3aced9a9459937619179ace5186654f086bd5aee947d5392efeb378ee32c6420e86fd3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=d42b64856cf0da56b68e06741027c93d&id=6b2b82387d8131017f15dcc8&taste=1&supportDLTaste=0&mode=1&tr=manual&s=eeea4f93224cb5d0acb307f280bd0430
+更新日志链接: https://gauss-compotacostauto-cn.allawnfs.com/remove-2e4867816a4746702c212bcab1c8bc1f/component-ota/26/12/23/13602ad8cbca45ee8625d33939da1e34.html
